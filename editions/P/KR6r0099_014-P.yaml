@@ -8,6 +8,8 @@ body:
   hash: sha256:8e8e173fa91e7109e39df80ca07e3110fd8d7363d9a195cfeb8f9a0882400d56
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 宗門綂要續集卷第十一下　　　　　傾三, id: KR6r0099_P_11b-juan-start, juan_n: 11b, jhead: 宗門綂要續集卷第十一下　　　　　傾三}
+  - {type: 'cbeta:mulu', offset: 23, content: 青原下第二世（二）, id: KR6r0099_P_11b-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 583, content: 青原下第三世, id: KR6r0099_P_11b-mulu-2, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 6242, content: 宗門綂要續集卷第十一下, id: KR6r0099_P_11b-juan-end, juan_n: 11b, jhead: 宗門綂要續集卷第十一下}
 metadata:
   title: 宗門統要正續集
@@ -17,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/P/P154/P154n1519.xml
     old_id: P154n1519
-hash: sha256:4a9e37257150412f392c5f94d1f7ea67524af4f864034a3c46071e88d54d0c43
+hash: sha256:f6644f5e4a8f2bcf06943216bd6a19b1705c2a963c44fbbcce2042ab6af10dd0

@@ -8,6 +8,9 @@ body:
   hash: sha256:690994d46beed5e6af0763b6ada7c558468e639d73c12b109286365673916a15
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 宗門綂要續集卷第十一上　　　　　傾二, id: KR6r0099_P_11a-juan-start, juan_n: 11a, jhead: 宗門綂要續集卷第十一上　　　　　傾二}
+  - {type: 'cbeta:mulu', offset: 23, content: 六祖大師嗣法, id: KR6r0099_P_11a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 399, content: 青原下第一世, id: KR6r0099_P_11a-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1082, content: 青原下第二世（一）, id: KR6r0099_P_11a-mulu-3, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 6044, content: 宗門綂要續集卷第十一上, id: KR6r0099_P_11a-juan-end, juan_n: 11a, jhead: 宗門綂要續集卷第十一上}
 metadata:
   title: 宗門統要正續集
@@ -17,4 +20,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/P/P154/P154n1519.xml
     old_id: P154n1519
-hash: sha256:7027f87773d584ba18c54b7bdf6601ddafcd187092bacc2229fc73414cba6f91
+hash: sha256:0a737db12afb4ba314164fa711c3bdc6c2db03ef1a2c040199e04f6edfcbe177
